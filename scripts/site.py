@@ -364,9 +364,7 @@ def shell(title, desc, body, script=''):
             f'initial-scale=1"><title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta property="og:title" '
             f'content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" '
             f'content="{SITE_URL}paperlib-map.png"><meta name="twitter:card" content="summary_large_image"><style>{CSS}</style></head>'
-            f'<body><main><nav><a href="index.html">Map</a><a href="papers.html">Search all papers</a><a href="https://github.com/'
-            f'google-deepmind/formal-papers">formal-papers on GitHub</a><a href="https://github.com/Robertboy18/paperlib-graph">'
-            f'Source</a></nav>{body}</main>' + (f'<script>{script}</script>' if script else '') + '</body></html>')
+            f'<body><main><nav><a href="index.html">Map</a><a href="papers.html">Search all papers</a></nav>{body}</main>' + (f'<script>{script}</script>' if script else '') + '</body></html>')
 
 
 def years_chart(papers):
