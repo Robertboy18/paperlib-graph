@@ -48,7 +48,7 @@ def main(root, summary, out):
                     overall[k] += 1
                     fields[k].add(rel[0])
     top = [dict(works[k], modules=n, fields=sorted(fields[k])) for k, n in overall.most_common(40)]
-    per_area = {a: [dict(works[k], modules=n) for k, n in c.most_common(3)] for a, c in by_area.items()}
+    per_area = {a: [dict(works[k], modules=n) for k, n in c.most_common(8)] for a, c in by_area.items()}
     json.dump({'distinct_works': len(works), 'top': top, 'per_area': per_area}, open(out, 'w'), indent=1)
     print(f'{len(works):,} distinct cited works; top: {top[0]["title"][:60]} ({top[0]["modules"]} modules)')
 
